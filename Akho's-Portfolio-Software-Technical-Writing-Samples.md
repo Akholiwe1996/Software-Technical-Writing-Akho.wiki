@@ -10,5 +10,7 @@ Documentation
 --- | --- | --- 
 
 
+![This is a Car](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Porsche-911-Targa-4-GTS-1.jpg)
+
 
 
