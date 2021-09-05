@@ -24,6 +24,8 @@ Press calculator app to open. Allocated far left of the screen.
 Math symbols are marked in orange.
 Numbers are marked in dark grey. 
 
+![Step 2 (Calculator numbers and Math symbols)](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Calculator%20pic%202.jpg)
+
 ## Calculate coffee and sandwich price (Step 3)
 
 Number space will show answer after adding prices.
