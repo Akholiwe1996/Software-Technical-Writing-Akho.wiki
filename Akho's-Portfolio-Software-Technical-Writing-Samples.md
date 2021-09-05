@@ -12,5 +12,25 @@ Documentation
 
 ![This is a Car](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Porsche-911-Targa-4-GTS-1.jpg)
 
+# Calculator Exercise
+## Calculator app access (Step 1)
+
+Press calculator app to open. Allocated far left of the screen.
+
+
+
+## Calculator numbers and math symbols (Step 2)
+
+Math symbols are marked in orange.
+Numbers are marked in dark grey. 
+
+## Calculate coffee and sandwich price (Step 3)
+
+Number space will show answer after adding prices.
+
+Place image here
+Describe addition and subtraction signs and numbers. Describe where answer will appear. 
+
+
 
 
