@@ -17,7 +17,7 @@ Documentation
 
 Press calculator app to open. Allocated far left of the screen.
 
-
+![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/f4ae66a8570b76ea88ae3912d8cdfd407223ebd6/Calculator%20pic%201.jpeg)
 
 ## Calculator numbers and math symbols (Step 2)
 
