@@ -33,6 +33,9 @@ Documentation
 
 * Number space will show answer after adding prices.
 
+![Step 3 (Answer will appear in number space)](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Calculator%20pic%203.jpg)
+
+
 
 
 
