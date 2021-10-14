@@ -22,8 +22,25 @@ Here you will find all the features of a Microsoft Calculator.
 * Pressure (Atmosphere and Bar) converter features 
 * Angle (Degree and Radians) converter features
 
-## Example (Microsoft Standard Calculator features diagram)
- 
+## Microsoft Standard Calculator features 
+![Microsoft Standard Calculator image](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Microsoft%20calculator.jpeg)
+
+### Prerequisites
+Microsoft Calculator Standard feature is suited for basic math:
+* Addition
+* Subtraction 
+* Multiplication
+* Division
+* Equal sign 
+
+### Steps 
+1. Select 'Start' icon or search bar on laptop/desktop.
+
+2. Type or search 'Calculator'. 
+3. Select 'Calculator' app. 
+4. The Standard Microsoft Calculator feature opens. 
+
+
 
 
 
