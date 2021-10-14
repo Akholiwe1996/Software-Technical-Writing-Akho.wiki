@@ -51,7 +51,7 @@ Microsoft Calculator Standard feature is suited for basic math:
 4. The Standard Microsoft Calculator feature opens. 
 
 
-
+![Default standard calculator](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Microsoft%20calculator.jpeg)
 
 
 
