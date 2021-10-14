@@ -45,6 +45,9 @@ Microsoft Calculator Standard feature is suited for basic math:
 
 
 3. Select 'Calculator' app. 
+
+![Select 'Calculator' ](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Step%203.jpg)
+
 4. The Standard Microsoft Calculator feature opens. 
 
 
