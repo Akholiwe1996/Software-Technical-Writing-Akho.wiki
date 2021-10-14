@@ -36,6 +36,10 @@ Microsoft Calculator Standard feature is suited for basic math:
 ### Steps 
 1. Select 'Start' icon or search bar on laptop/desktop.
 
+
+![Microsoft 'Start' icon](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Snip%201.JPG)
+
+
 2. Type or search 'Calculator'. 
 3. Select 'Calculator' app. 
 4. The Standard Microsoft Calculator feature opens. 
