@@ -42,7 +42,7 @@ Microsoft Calculator Standard feature is suited for basic math:
 
 2. Type or search 'Calculator'. 
 
-![Microsoft 'Calculator' search](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Step%202.jpg)
+
 
 3. Select 'Calculator' app. 
 4. The Standard Microsoft Calculator feature opens. 
