@@ -56,7 +56,7 @@ Microsoft Calculator Standard feature is suited for basic math:
 
 
 ## Microsoft Scientific Calculator features
- 
+![Microsoft Scientific Calculator ](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Micorsoft%20Scientific%20calculator.PNG)
 
 ### Prerequisites
 The Microsoft Scientific Calculator is suited for scientific and algebraic equations. 
