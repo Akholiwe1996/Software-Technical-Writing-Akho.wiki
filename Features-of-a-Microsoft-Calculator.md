@@ -3,7 +3,7 @@
 Here you will find all the features of a Microsoft Calculator. 
 ## Detailed Overview (Calculator features and converter features) 
 ### Microsoft Calculator features: 
-* Standard Calculator features
+* [Microsoft Standard Calculator](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/wiki/Features-of-a-Microsoft-Calculator/_edit#microsoft-standard-calculator-features)
 * Scientific Calculator features
 * Programmer Calculator features
 * Date Calculator features
@@ -22,7 +22,7 @@ Here you will find all the features of a Microsoft Calculator.
 * Pressure (Atmosphere and Bar) converter features 
 * Angle (Degree and Radians) converter features
 
-## Microsoft Standard Calculator features 
+## Microsoft Standard Calculator features
 ![Microsoft Standard Calculator image](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Microsoft%20calculator.jpeg)
 
 ### Prerequisites
@@ -55,6 +55,31 @@ Microsoft Calculator Standard feature is suited for basic math:
 
 
 
+## Microsoft Scientific Calculator features
+ 
 
+### Prerequisites
+The Microsoft Scientific Calculator is suited for scientific and algebraic equations. 
+Below are the symbol names in the Scientific Calculator.
 
+* Pie symbol  
+* Memory Add symbol
+* Memory Subtract symbol 
+* Memory Store symbol
+* Factorial symbol
+* Vertical bars symbol
+* Floor brackets symbol
+* Ceiling brackets symbol
+* Cancel button symbol
+* constant/Euler's symbol
+* Log symbol 
+* Mod symbol
+* Square root to the power of two symbol
+* Cube root to the power of three symbol
+* Squared symbol to the power of two symbol
+* Natural logarithmic function symbol 
+* Multiplication 10x symbol 
+* exp symbol
+
+### Steps
 
