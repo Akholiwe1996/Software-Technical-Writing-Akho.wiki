@@ -82,4 +82,4 @@ Below are the symbol names in the Scientific Calculator.
 * exp symbol
 
 ### Steps
-
+![Pie symbol ](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/MS%20Cal%20Pie.PNG)
