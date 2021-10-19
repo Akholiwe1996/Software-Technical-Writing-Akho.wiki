@@ -81,5 +81,38 @@ Below are the symbol names in the Scientific Calculator.
 * Multiplication 10x symbol 
 * exp symbol
 
-### Steps
+### Symbols explained
+
+1. **Select the pie symbol.**
+The pie symbol and value are circled in yellow. 
+
 ![Pie symbol ](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/MS%20Cal%20Pie.PNG)
+
+2.** Select the Memory Add symbol.**
+The displayed number or equation is subtracted from the memory.
+
+3. **Select the Memory Subtract symbol.** 
+The displayed number or equation is added to the memory.
+
+4. **Select the Memory Store symbol.** 
+This puts the displayed number or equation into the memory to save. Best used for numbers or equations that require constant addition or subtraction.
+
+5. **Vertical bars symbol.**
+This symbol gives an absolute value. 
+
+6. **Floor brackets symbol.**
+This symbol rounds a number to a lower integer.  
+
+7. **Ceiling brackets symbol.**
+This symbol rounds a number to an upper integer.
+
+8. **Cancel symbol.**
+This symbol cancels all numbers and equations displayed in the numbers bar. 
+
+9. **Logarithm symbol. **
+This symbol is a quantity representing the power to which a fixed number (the base) must be raised to produce a given number.
+
+10. **Modulo symbol.**
+This symbol shows the remainder after dividing one number by another. 
+
+
