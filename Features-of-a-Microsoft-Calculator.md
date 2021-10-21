@@ -49,3 +49,4 @@ _**Step 4**_
 The calculator will appear. 
 
 
+![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Microsoft%20calculator.jpeg)
