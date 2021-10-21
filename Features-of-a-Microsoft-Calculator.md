@@ -42,3 +42,10 @@ _**Step 3**_
 
 Click the 'open' button circled in yellow to open the Microsoft calculator. 
 
+![Open button](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Screenshot%20(4)_LI.jpg)
+
+_**Step 4**_
+
+The calculator will appear. 
+
+
