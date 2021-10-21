@@ -36,3 +36,9 @@ _**Step 2**_
 Type the letters, 'ca', and the calculator application will appear. 
 
 
+![Search bar ](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Screenshot%20(2).png)
+
+_**Step 3**_
+
+Click the 'open' button circled in yellow to open the Microsoft calculator. 
+
