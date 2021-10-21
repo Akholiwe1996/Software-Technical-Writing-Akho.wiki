@@ -26,5 +26,13 @@ You will need to know how to open the Microsoft calculator application before us
 
 _**Step 1**_
 
-Go to the search bar. 
+Go to the search bar (Section circled in yellow). 
+
+![Search bar ](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Search%20bar%20pic.PNG)
+
+
+_**Step 2**_
+
+Type the letters, 'ca', and the calculator application will appear. 
+
 
