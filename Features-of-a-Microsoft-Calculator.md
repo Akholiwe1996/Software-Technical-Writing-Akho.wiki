@@ -1,11 +1,11 @@
-## Deliverable of Microsoft Calculator: 
+# Deliverable of Microsoft Calculator: 
 The goal of this technical document is to show my grandmother where all the necessary features that she'll be using are and what they are used for through words and diagrams.
 
-Summary
+## Summary
 You will find Microsoft calculator features needed to make loaves of bread. 
 
-Detailed Overview
-You will use six features on the Microsoft Calculator: 
+## Detailed Overview
+### You will use six features on the Microsoft Calculator: 
 1. Standard calculator feature.
 2. Currency converter feature.
 3. Length converter feature. 
@@ -13,4 +13,18 @@ You will use six features on the Microsoft Calculator:
 5. Time feature. 
 6. Date feature. 
 
-Example
+## Example
+![Microsoft standard calculator image](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Microsoft%20calculator.jpeg)
+
+## Task 
+### Summary
+I will provide a brief summary of tasks that must be followed to do the steps and achieve the intended goals. 
+
+### Prerequisites
+You will need to know how to open the Microsoft calculator application before use. 
+**Microsoft Calculator access procedure:**
+
+_**Step 1**_
+
+Go to the search bar. 
+
