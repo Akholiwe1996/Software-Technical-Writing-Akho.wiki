@@ -84,7 +84,7 @@ Click on the Currency feature **(circled in yellow)** below the word, 'Converter
 
 On the Currency feature, you will see two currency sections. Click on the top tab that displays a currency, i.e., US Dollar, with a bottom-facing arrow.
 
- 
+
 
 ### Step 4 
 
