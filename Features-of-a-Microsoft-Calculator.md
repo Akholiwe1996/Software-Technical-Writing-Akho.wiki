@@ -82,9 +82,9 @@ Click on the Currency feature **(circled in yellow)** below the word, 'Converter
 
 ### Step 3 
 
-On the Currency feature, you will see two currency sections. Click on the top tab that displays a currency, i.e., US Dollar, with a bottom-facing arrow.
+On the Currency feature, you will see two currency sections. Click on the top tab that displays a currency **(circled in yellow)**, i.e., US Dollar, with a bottom-facing arrow.
 
-
+![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Currency%20pic%203.JPG)
 
 ### Step 4 
 
