@@ -100,7 +100,7 @@ Click the bottom currency section tab and select the currency you want to conver
 
 ### Step 6
 
-Select the amount of money you want to convert. (circled in yellow) 
+Select the amount of money you want to convert. **(circled in yellow)** 
 
 ![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Currency%20pic%206.JPG)
 
