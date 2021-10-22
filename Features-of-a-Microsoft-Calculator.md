@@ -88,11 +88,15 @@ On the Currency feature, you will see two currency sections. Click on the top ta
 
 ### Step 4 
 
-Select the currency type you have, i.e. Euro.
+Select the currency type you have, i.e. Euro. **(Circled in yellow)**
+
+![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Currency%204.JPG)
 
 ### Step 5
 
 Click the bottom currency section tab and select the currency you want to convert to. 
+
+
 
 ### Step 6
 
