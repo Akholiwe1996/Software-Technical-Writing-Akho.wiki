@@ -70,7 +70,9 @@ Operate Standard features like a normal calculator.
 
 ### Step 1
 
-Click on the open navigation tap next to the word, 'Standard'. 
+Click on the open navigation tap (circled in yellow) next to the word, 'Standard'. 
+
+![Currency pic 1](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Currency%20pic%201.PNG)
 
 ### Step 2
 
