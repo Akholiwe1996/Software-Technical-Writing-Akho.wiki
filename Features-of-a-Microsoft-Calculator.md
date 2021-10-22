@@ -70,17 +70,21 @@ Operate Standard features like a normal calculator.
 
 ### Step 1
 
-Click on the open navigation tap (circled in yellow) next to the word, 'Standard'. 
+Click on the open navigation tap **(circled in yellow)** next to the word, 'Standard'. 
 
 ![Currency pic 1](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Currency%20pic%201.PNG)
 
 ### Step 2
 
-Click on the Currency feature below the word, 'Converter'. 
+Click on the Currency feature **(circled in yellow)** below the word, 'Converter'. 
+
+![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Currency%20pic%202.JPG)
 
 ### Step 3 
 
-On the Currency feature, you will see two currency sections. Click on the top tab that displays a currency, i.e., US Dollar, with a bottom-facing arrow. 
+On the Currency feature, you will see two currency sections. Click on the top tab that displays a currency, i.e., US Dollar, with a bottom-facing arrow.
+
+ 
 
 ### Step 4 
 
