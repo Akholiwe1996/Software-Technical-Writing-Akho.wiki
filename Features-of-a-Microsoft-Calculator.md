@@ -21,32 +21,77 @@ You will find Microsoft calculator features needed to make loaves of bread.
 I will provide a brief summary of tasks that must be followed to do the steps and achieve the intended goals. 
 
 ### Prerequisites
-You will need to know how to open the Microsoft calculator application before use. 
+You will need to know how to open the Microsoft calculator application before use. Follow four directions to open the Microsoft Calculator to open the application
+ 
 **Microsoft Calculator access procedure:**
 
-_**Step 1**_
+_**Direction 1**_
 
 Go to the search bar (Section circled in yellow). 
 
 ![Search bar ](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Search%20bar%20pic.PNG)
 
 
-_**Step 2**_
+_**Direction 2**_
 
 Type the letters, 'ca', and the calculator application will appear. 
 
 
 ![Search bar ](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Screenshot%20(2).png)
 
-_**Step 3**_
+_**Direction 3**_
 
 Click the 'open' button circled in yellow to open the Microsoft calculator. 
 
 ![Open button](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Screenshot%20(4)_LI.jpg)
 
-_**Step 4**_
+_**Direction 4**_
 
 The calculator will appear. 
 
 
 ![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Microsoft%20calculator.jpeg)
+
+
+## Steps 
+
+## Section 1: Standard Calculator features 
+
+_**(Purpose- Calculate how many people will eat the homemade bread)**_
+
+### Step 1
+Operate Standard features like a normal calculator. 
+
+![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Microsoft%20calculator.jpeg)
+
+## Section 2: Currency feature. 
+
+**_(Purpose- Calculate the exchange rate from the Euro to the Rand on the amount of money needed to purchase the ingredients)_** 
+
+### Step 1
+
+Click on the open navigation tap next to the word, 'Standard'. 
+
+### Step 2
+
+Click on the Currency feature below the word, 'Converter'. 
+
+### Step 3 
+
+On the Currency feature, you will see two currency sections. Click on the top tab that displays a currency, i.e., US Dollar, with a bottom-facing arrow. 
+
+### Step 4 
+
+Select the currency type you have, i.e. Euro.
+
+### Step 5
+
+Click the bottom currency section tab and select the currency you want to convert to. 
+
+### Step 6
+
+Select the amount of money you want to convert. 
+
+
+
+
