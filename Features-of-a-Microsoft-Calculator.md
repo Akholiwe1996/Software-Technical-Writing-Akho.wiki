@@ -105,3 +105,32 @@ Select the amount of money you want to convert. **(circled in yellow)**
 ![](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Currency%20pic%206.JPG)
 
 
+
+## Section 3: Length feature
+
+**_(Purpose- Measure the length of the bread loaves to determine the thickness of slices)_**
+
+### Step 1
+
+After opening the navigation tab **(circled in yellow)**, click the Length feature **(circled in blue)**.  
+
+### Step 2
+
+On the length feature, two sections appear. On the right side of each measuring metric **(circled in yellow)** is a small arrow that points downward **(circled in blue)**.
+
+### Step 3 
+
+To convert inches into centimeters, select the 'Meters' section **(circled in yellow)**.
+
+### Step 4
+
+Click 'Centimeters' **(circled in yellow)** to change the measurement metric. 
+
+### Step 5
+
+Once selected, add the numbers you want to convert. **(Number sections circled in yellow)**
+ 
+
+
+
+
