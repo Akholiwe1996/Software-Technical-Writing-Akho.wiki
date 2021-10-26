@@ -132,6 +132,8 @@ To convert inches into centimeters, select the 'Meters' section **(circled in ye
 
 Click 'Centimeters' **(circled in yellow)** to change the measurement metric. 
 
+![Length Step 4](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Length%20step%203.JPG)
+
 ### Step 5
 
 Once selected, add the numbers you want to convert. **(Number sections circled in yellow)**
