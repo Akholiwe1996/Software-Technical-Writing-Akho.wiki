@@ -120,7 +120,7 @@ After opening the navigation tab **(circled in yellow)**, click the Length featu
 
 On the length feature, two sections appear. On the right side of each measuring metric **(circled in yellow)** is a small arrow that points downward **(circled in blue)**.
 
-
+![Length Step 2](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Length%20step%202.JPG)
 
 ### Step 3 
 
