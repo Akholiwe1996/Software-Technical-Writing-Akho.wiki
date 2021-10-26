@@ -138,7 +138,7 @@ Click 'Centimeters' **(circled in yellow)** to change the measurement metric.
 
 Once selected, add the numbers you want to convert. **(Number sections circled in yellow)**
  
-
+![Length Step 5](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Length%20step%205.JPG)
 
 
 
