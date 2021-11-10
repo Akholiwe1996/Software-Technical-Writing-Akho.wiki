@@ -144,14 +144,20 @@ Once selected, add the numbers you want to convert. **(Number sections circled i
 ## Section 4: Temperature converter feature
 _**(Purpose: Track the temperature needed to bake the bread)**_
 
-Step 1 
+### Step 1 
 
-Click the Navigation tab 'circled in yellow', and go to the Temperature Feature 'circled in blue.' 
+Click the Navigation tab **(circled in yellow)**, and go to the Temperature Feature **(circled in blue)**. 
 
 ![Temp pic 1](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Temp%20pic%201.JPG)
 
-Step 2
+### Step 2
 
-The Temperature feature displays two temperature scales. The first one is Fahrenheit, circled in yellow and the one below is circled Celsius in blue. 
+The Temperature feature displays two temperature scales. The first one is Fahrenheit, **(circled in yellow)** and the one below is Celsius **(circled in blue)**. 
+
+![Temp pic 2](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Temp%20pic%202.JPG)
+
+### Step 3
+
+Add the numbers you want to convert from Fahrenheit to Celsius. To convert to the Kelvin scale, click the down arrow(s) **(circled in yellow)**. 
 
 
