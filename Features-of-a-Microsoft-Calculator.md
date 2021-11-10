@@ -166,4 +166,5 @@ Add the numbers you want to convert from Fahrenheit to Celsius. To convert to th
 
 You can convert to Kelvin scale if needed **(Circled in yellow)**. 
 
+![Temp pic 4](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Temp%204.JPG)
 
