@@ -160,4 +160,10 @@ The Temperature feature displays two temperature scales. The first one is Fahren
 
 Add the numbers you want to convert from Fahrenheit to Celsius. To convert to the Kelvin scale, click the down arrow(s) **(circled in yellow)**. 
 
+![Temp 3](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Temp%203.JPG)
+
+### Step 4
+
+You can convert to Kelvin scale if needed **(Circled in yellow)**. 
+
 
