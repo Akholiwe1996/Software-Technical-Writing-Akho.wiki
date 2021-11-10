@@ -141,4 +141,7 @@ Once selected, add the numbers you want to convert. **(Number sections circled i
 ![Length Step 5](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Length%20step%205.JPG)
 
 
+## Section 4: Temperature converter feature
+_**(Purpose: Track the temperature needed to bake the bread)**_
 
+Step 1 
