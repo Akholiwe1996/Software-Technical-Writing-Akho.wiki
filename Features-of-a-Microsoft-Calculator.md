@@ -145,3 +145,13 @@ Once selected, add the numbers you want to convert. **(Number sections circled i
 _**(Purpose: Track the temperature needed to bake the bread)**_
 
 Step 1 
+
+Click the Navigation tab 'circled in yellow', and go to the Temperature Feature 'circled in blue.' 
+
+![Temp pic 1](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Temp%20pic%201.JPG)
+
+Step 2
+
+The Temperature feature displays two temperature scales. The first one is Fahrenheit, circled in yellow and the one below is circled Celsius in blue. 
+
+
