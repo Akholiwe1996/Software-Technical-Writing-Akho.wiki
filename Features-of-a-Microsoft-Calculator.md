@@ -5,7 +5,7 @@ The goal of this technical document is to show my grandmother where all the nece
 You will find Microsoft calculator features needed to make loaves of bread. 
 
 ## Detailed Overview
-### You will use six features on the Microsoft Calculator: 
+### You will use **6** features on the Microsoft Calculator: 
 1. Standard calculator feature.
 2. Currency converter feature.
 3. Length converter feature. 
@@ -21,7 +21,7 @@ You will find Microsoft calculator features needed to make loaves of bread.
 I will provide a brief summary of tasks that must be followed to do the steps and achieve the intended goals. 
 
 ### Prerequisites
-You will need to know how to open the Microsoft calculator application before use. Follow four directions to open the Microsoft Calculator to open the application
+You will need to know how to open the Microsoft calculator application before use. Follow **4** directions to open the Microsoft Calculator to open the application.
  
 **Microsoft Calculator access procedure:**
 
