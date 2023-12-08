@@ -1,13 +1,10 @@
 ## Task 
 
-![Pic 1](Stratsfix Gen Principal (1).jpg)
-
 ### Summary
-In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
+In this guide, you'll discover the basics of using Gmail effortlessly. Learn to compose and send emails, organise your inbox with labels and folders, and master essential features like attachments and search. Use the full potential of Gmail with easy-to-follow steps for a seamless email experience.
 
 ### Prerequisites
-
-In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
+You will need a Gmail account in order to use Gmail as an individual. Be sure to create an account with a password you can sign in with. 
 
 ### Steps
 
