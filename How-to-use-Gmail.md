@@ -10,6 +10,34 @@ You will need a Gmail account in order to use Gmail as an individual. Be sure to
 
 In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
 
+To use basic Gmail functions, follow these 5 simple steps. 
+
+### 1. How to compose and send emails (Send to one person or many individuals)
+Once on your Gmail page, you will see the word, 'Compose'.
+[Image]
+
+
+Click on Compose, you will see a 'New Message' tab appear. 
+[Image]
+
+
+Add image and briefly explain where you type your email and where you type the person who will receive the email. 
+[Image]
+
+
+### 2. How to attach images and/or documents to your email (Add the text box below where you can change fonts and letter size)
+
+
+### 3. How to delete emails
+
+
+### 4. How to search for emails
+
+ 
+### 5. How to use the Advanced search feature to find emails
+
+
+
 ### Result
 
 In this section provide information on the expected result, once the user performs the steps of the task.
