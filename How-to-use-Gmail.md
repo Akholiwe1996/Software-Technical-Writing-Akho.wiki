@@ -13,10 +13,14 @@ In this section provide the steps that the users need to follow to achieve the n
 To use basic Gmail functions, follow these 5 simple steps. 
 
 ### 1. How to compose and send emails (Send to one person or many individuals)
-Once on your Gmail page, you will see the word, 'Compose'.
+
 ![Gmail Compose](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20Compose%20Button.PNG)
 
-Click on Compose, you will see a 'New Message' tab appear. 
+Once on your Gmail page, you will see the word, '**Compose**'.
+
+
+
+Click on Compose, you will see a '**New Message**' tab appear. 
 [Image]
 
 
