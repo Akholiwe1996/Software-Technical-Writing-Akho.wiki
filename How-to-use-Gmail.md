@@ -29,7 +29,7 @@ To use basic Gmail functions, follow these 5 simple steps.
 ![New Message Tab](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20New%20Message%20Button.PNG)
 
 
-* Enter the recipient's email in the '**Recipients**' space and the email subject in the '**Subject**' space above. Your email message goes in the marked space.
+* Enter the recipient's email in the '**Recipients**' space and the email subject in the '**Subject**' space above. Your email message goes in the **RED marked** space.
 
 
 [Image]
