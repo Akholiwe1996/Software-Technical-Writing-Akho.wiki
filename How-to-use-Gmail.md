@@ -72,7 +72,9 @@ To use basic Gmail functions, follow these 5 simple steps.
 
 ### Example
 
-In this section example on performing the steps to achieve the expected result. 
+* This is how a Gmail message should look like before sending it. 
+
+![Gmail Complete](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Complete%20Gmail.jpg)
 
 ## Reference
 
