@@ -57,6 +57,7 @@ To use basic Gmail functions, follow these 5 simple steps.
 * Type the email you want in the **YELLOW marked** area. 
 
 
+![Gmail Search](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20Search.PNG)
 
  
 ### 5. How to use the Advanced search feature to find emails
@@ -64,8 +65,8 @@ To use basic Gmail functions, follow these 5 simple steps.
 
 
 ### Result
+This is what to expect when composing an email on Gmail. 
 
-In this section provide information on the expected result, once the user performs the steps of the task.
 
 ### Example
 
