@@ -29,13 +29,19 @@ To use basic Gmail functions, follow these 5 simple steps.
 ![New Message Tab](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20New%20Message%20Button.PNG)
 
 
-* Enter the recipient's email in the '**Recipients**' space and the email subject in the '**Subject**' space above. Your email message goes in the **RED marked** space.
+* Enter the recipient's email address in the '**Recipients**' space and the email subject in the '**Subject**' space above. Your email message goes in the **RED marked** space.
 
 
-[Image]
+
+![Gmail Message area](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20Message%20area.PNG)
 
 
-### 2. How to attach images and/or documents to your email (Add the text box below where you can change fonts and letter size)
+### 2. How to attach documents/or insert images to your email 
+
+* To attach documents or files, click the **attach symbol (Circled Yellow)**, and select file. 
+
+
+
 
 
 ### 3. How to delete emails
