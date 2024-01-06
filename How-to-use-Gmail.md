@@ -47,11 +47,16 @@ To use basic Gmail functions, follow these 5 simple steps.
 
 ### 3. How to delete emails
 
-Select the email message (GREEN marked) and click the delete button (RED marked). 
+* Select the email message **(GREEN marked)** and click the **delete button (RED marked)**. 
 
+
+![Gmail Delete](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20Delete.PNG)
 
 
 ### 4. How to search for emails
+* Type the email you want in the **YELLOW marked** area. 
+
+
 
  
 ### 5. How to use the Advanced search feature to find emails
