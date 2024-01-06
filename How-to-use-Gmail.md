@@ -24,10 +24,14 @@ To use basic Gmail functions, follow these 5 simple steps.
 
 
 * Click on Compose, you will see a '**New Message**' tab appear. 
-[Image]
 
 
-Add image and briefly explain where you type your email and where you type the person who will receive the email. 
+![New Message Tab](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20New%20Message%20Button.PNG)
+
+
+* Enter the recipient's email in the '**Recipients**' space and the email subject in the '**Subject**' space above. Your email message goes in the marked space.
+
+
 [Image]
 
 
