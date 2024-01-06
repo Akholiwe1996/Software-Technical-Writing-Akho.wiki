@@ -42,7 +42,7 @@ To use basic Gmail functions, follow these 5 simple steps.
 * To select images, click the **image symbol (BLUE marked)**, and select image. 
 
 
-![Gmail Attach](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20Attach%20Symbol.PNG)
+Image
 
 
 ### 3. How to delete emails
