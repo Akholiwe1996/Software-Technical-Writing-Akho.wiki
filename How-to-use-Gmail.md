@@ -65,8 +65,10 @@ To use basic Gmail functions, follow these 5 simple steps.
 
 
 ### Result
-This is what to expect when composing an email on Gmail. 
+* This is what to expect when composing an email on Gmail. 
 
+
+![Gmail GIF](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20GIF.gif)
 
 ### Example
 
