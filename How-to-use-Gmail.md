@@ -38,10 +38,11 @@ To use basic Gmail functions, follow these 5 simple steps.
 
 ### 2. How to attach documents/or insert images to your email 
 
-* To attach documents or files, click the **attach symbol (Circled Yellow)**, and select file. 
+* To attach documents or files, click the **attach symbol (YELLOW marked)**, and select file. 
+* To select images, click the **image symbol (BLUE marked)**, and select image. 
 
 
-
+![Gmail Attach](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20Attach%20Symbol.PNG)
 
 
 ### 3. How to delete emails
