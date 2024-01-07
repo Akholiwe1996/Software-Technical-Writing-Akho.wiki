@@ -1,7 +1,7 @@
 ## Task 
 
 ### Summary
-In this guide, you'll discover the basics of using Gmail effortlessly. Learn to compose and send emails, organise your inbox with labels and folders, and master essential features like attachments and search. Use the full potential of Gmail with easy-to-follow steps for a seamless email experience.
+Explore Gmail basics effortlessly in this guide. Learn to compose emails, search, delete, and master features like attaching files and images with simple steps for a seamless email experience.
 
 ### Prerequisites
 You will need a Gmail account in order to use Gmail as an individual. Be sure to create an account with a password you can sign in with. 
