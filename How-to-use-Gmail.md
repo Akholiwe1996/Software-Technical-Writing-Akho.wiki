@@ -59,9 +59,6 @@ To use basic Gmail functions, follow these 5 simple steps.
 
 ![Gmail Search](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20Search.PNG)
 
- 
-### 5. How to use the Advanced search feature to find emails
-
 
 
 ### Result
@@ -77,6 +74,13 @@ To use basic Gmail functions, follow these 5 simple steps.
 ![Gmail Complete](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Complete%20Gmail.jpg)
 
 ## Reference
+Discover these articles with tips for advanced Gmail features. 
+
+* [Advanced Gmail Tips to Help You Manage Email Like a Pro](https://hiverhq.com/blog/advanced-gmail-tips)
+
+* [We Found 21 of the Best Gmail Features](https://gizmodo.com/21-of-the-best-gmail-features-you-might-not-have-found-1833765905)
+
+* [6 Gmail AI features to help save you time](https://blog.google/products/gmail/gmail-ai-features/)
 
 ### Summary
 In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page.
