@@ -73,7 +73,7 @@ To use basic Gmail functions, follow these 5 simple steps.
 
 ![Gmail Complete](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Complete%20Gmail.jpg)
 
-## Reference
+## Reference (Tips for advanced Gmail features)
 Discover these articles with tips for advanced Gmail features. 
 
 * [Advanced Gmail Tips to Help You Manage Email Like a Pro](https://hiverhq.com/blog/advanced-gmail-tips)
@@ -82,7 +82,9 @@ Discover these articles with tips for advanced Gmail features.
 
 * [6 Gmail AI features to help save you time](https://blog.google/products/gmail/gmail-ai-features/)
 
+* [How to Change Font & Font Size in Gmail](https://www.rightinbox.com/blog/change-font-size-in-gmail)
+
 ### Summary
-In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page.
+Learn to send emails on Gmail and check the reference section for tips on using advanced features and AI prompts in your messages.
 
 Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information. 
