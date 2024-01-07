@@ -6,6 +6,8 @@ In this guide, you'll discover the basics of using Gmail effortlessly. Learn to 
 ### Prerequisites
 You will need a Gmail account in order to use Gmail as an individual. Be sure to create an account with a password you can sign in with. 
 
+![Gmail Account GIF](https://github.com/Akholiwe1996/Software-Technical-Writing-Akho/blob/main/Gmail%20Account%20GIF.gif)
+
 ### Steps
 
 In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
